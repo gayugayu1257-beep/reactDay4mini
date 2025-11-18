@@ -1,0 +1,47 @@
+/* General Page Styling */
+body {
+  background: #f3f3f3;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* Main App Container */
+div {
+  padding: 20px;
+}
+
+/* Headings */
+h1, h2, h3 {
+  color: #333;
+  margin-bottom: 10px;
+}
+
+/* Paragraph Text */
+p {
+  font-size: 18px;
+  color: #444;
+  margin-bottom: 10px;
+}
+
+/* Counter Button Styling */
+button {
+  padding: 8px 16px;
+  background: #00ffaa;
+  color: rgb(15, 14, 14);
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 8px;
+}
+
+button:hover {
+  background: #003ec9;
+}
+
+.externalText {
+  color: red;
+  font-weight: bold;
+  font-size: 22px;
+}
